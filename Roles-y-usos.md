@@ -31,7 +31,7 @@
 **Buscar Profesionales**. Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios. 
 
 
-## como Profesional
+## como Profesional:
 
 **Registrar Servicio**
 
