@@ -18,9 +18,23 @@
 *  Avatar
 *  NickName
 * || CIF, Nombre empresa 
+* Servicios [ ]
 
 # UseHistories
 
 ## como Usuario:
 
-**Buscar servicios**. Mediante los botones que agrupan las 3 categorías iniciales (FrontEnd, BackEnd y DevOps)
+**Buscar servicios**. Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_) mostrará todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
+
+**Registrarse como**. El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
+
+**Buscar Profesionales**. Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios. 
+
+
+## como Profesional
+
+**Registrar Servicio**
+
+**Editar Servicio** (activo / suspendido)
+
+**Eliminar Servicio**
