@@ -21,5 +21,6 @@
 
 # UseHistories
 
-## Como Usuario
+## como Usuario:
 
+**Buscar servicios**. Mediante los botones que agrupan las 3 categorías iniciales (FrontEnd, BackEnd y DevOps)
