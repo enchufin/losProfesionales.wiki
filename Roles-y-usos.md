@@ -20,3 +20,6 @@
 * || CIF, Nombre empresa 
 
 # UseHistories
+
+## Como Usuario
+
