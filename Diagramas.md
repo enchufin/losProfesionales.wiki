@@ -1,14 +1,14 @@
 # classDiagram
 ```mermaid
    classDiagram
-    class Usuario {
-        -String nombre
-        -String correo
-        -String contraseña
+    class User {
+        -String name
+        -String email
+        -String password
     }
     
-    class Profesional {
-        -String[] especialidades
+    class Professional {
+        -String[] specialties
         +activarServicio()
         +suspenderServicio()
         +aceptarSolicitud()
