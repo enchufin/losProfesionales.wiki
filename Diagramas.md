@@ -9,31 +9,35 @@
     
     class Professional {
         -String[] specialties
-        +activarServicio()
-        +suspenderServicio()
-        +aceptarSolicitud()
+        -String dniNif
+        -String companyName?
+        +switchCompetenceState()
+        +CRUDcompetence()
+        +acceptProject()
     }
     
-    class Empleador {
-        -String empresa
+    class Employer {
+        -String dniNif
+        -String companyName
+        -String cif
     }
     
-    class Servicio {
-        -String tipo
-        -Profesional profesional
+    class Competence {
+        -String typeOfCompetence
+        -Professional professional
     }
     
-    class Solicitud {
-        -Servicio servicio
-        -Empleador empleador
-        -Profesional profesional
-        -String estado
+    class Project {
+        -Competence service
+        -Employer employer
+        -Professional professional
+        -String projectState
     }
     
-    Usuario <|-- Profesional
-    Usuario <|-- Empleador
-    Profesional <-- Servicio
-    Empleador <-- Solicitud
-    Profesional --> Solicitud : aceptarSolicitud()
+    User <|-- Professional
+    User <|-- Employer
+    Professional <-- Competence
+    Employer <-- Project
+    Professional --> Project: aceptProject()
 
 ```
