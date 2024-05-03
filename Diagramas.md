@@ -5,6 +5,8 @@
         -String name
         -String email
         -String password
+        +register()
+        +login()
     }
     
     class Professional {
@@ -13,13 +15,17 @@
         -Competence[] competences
         +switchCompetenceState()
         +CRUDcompetence()
-        +acceptProject()
+        +acceptProjectRequest()
+        +finishedProject()
+
     }
     
     class Employer {
         -String dniNif
         -String companyName
         -String cif
+        +projectRequest()
+        +acceptFinishedProject()
     }
     
     class Competence {
