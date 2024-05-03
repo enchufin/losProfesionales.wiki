@@ -8,9 +8,9 @@
     }
     
     class Professional {
-        -String[] specialties
         -String dniNif
         -String companyName?
+        -Competence[] competences
         +switchCompetenceState()
         +CRUDcompetence()
         +acceptProject()
