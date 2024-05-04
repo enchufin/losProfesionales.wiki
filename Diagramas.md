@@ -36,7 +36,7 @@
     }
     
     class Project {
-        -Competence service
+        -Competence[] competences
         -Employer employer
         -Professional professional
         -String projectState
@@ -48,11 +48,14 @@
     
     User <|-- Professional
     User <|-- Employer
+    Competence <|-- Project
     Professional <-- Competence
     Employer <-- Project
     Professional --> Project: acceptProjectRequest()
     Professional --> Project: finishedProject()
-    Employer --> Project: projectRequest()
+    Employer --> project: projectRequest()
     Employer --> Project: acceptFinishedProject()
 
 ```
+
+Un proyecto puede constar de varias competencias de un mismo profesional...
