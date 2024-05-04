@@ -52,6 +52,7 @@
     User <|-- Employer
     Professional <-- Competence
     Employer <-- Project
+    Professional <-- Project
     Professional --> Project: acceptProjectRequest()
     Professional --> Project: finishedProjectRequest()
     Professional --> Competence: switchCompetenceState()
