@@ -14,7 +14,6 @@
         -String companyName?
         -Competence[] competences
         +switchCompetenceState()
-        +CRUDcompetence()
         +acceptProjectRequest()
         +finishedProject()
 
@@ -31,6 +30,9 @@
     class Competence {
         -String typeOfCompetence
         -Professional professional
+        -String competenceState
+        +CRUDcompetence()
+
     }
     
     class Project {
@@ -38,12 +40,17 @@
         -Employer employer
         -Professional professional
         -String projectState
+        -ObjectLiteral[] projectDates 
+        +CRUDproject() 
+
+
     }
     
     User <|-- Professional
     User <|-- Employer
     Professional <-- Competence
     Employer <-- Project
-    Professional --> Project: aceptProject()
+    Professional --> Project: acceptProjectRequest()
+    Professional --> Project: finishedProject()
 
 ```
