@@ -53,7 +53,7 @@
     Employer <-- Project
     Professional --> Project: acceptProjectRequest()
     Professional --> Project: finishedProject()
-    Employer --> project: projectRequest()
+    Employer --> Project: projectRequest()
     Employer --> Project: acceptFinishedProject()
 
 ```
