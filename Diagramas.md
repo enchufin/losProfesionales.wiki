@@ -13,9 +13,10 @@
         -String dniNif
         -String companyName?
         -Competence[] competences
+        +CRUDprofessional()
         +switchCompetenceState()
         +acceptProjectRequest()
-        +finishedProject()
+        +finishedProjectRequest()
 
     }
     
@@ -23,8 +24,9 @@
         -String dniNif
         -String companyName
         -String cif
+        +CRUDemployer()
         +projectRequest()
-        +acceptFinishedProject()
+        +acceptFinishedProjectRequest()
     }
     
     class Competence {
@@ -48,13 +50,13 @@
     
     User <|-- Professional
     User <|-- Employer
-    Competence <|-- Project
     Professional <-- Competence
     Employer <-- Project
     Professional --> Project: acceptProjectRequest()
-    Professional --> Project: finishedProject()
+    Professional --> Project: finishedProjectRequest()
+    Professional --> Competence: switchCompetenceState()
     Employer --> Project: projectRequest()
-    Employer --> Project: acceptFinishedProject()
+    Employer --> Project: acceptFinishedProjectRequest()
 
 ```
 
