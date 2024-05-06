@@ -1,4 +1,4 @@
-# classDiagram
+## classDiagram
 ```mermaid
    classDiagram
     class User {
@@ -62,3 +62,37 @@
 ```
 
 Un proyecto puede constar de varias competencias de un mismo profesional...
+
+
+---
+## Entity Relationship Diagram
+```mermaid
+erDiagram
+    PROFESSIONAL ||--|{ COMPETENCE : has
+    PROFESSIONAL{
+        string dniNif PK
+        String companyName
+        Competence[] competences
+    }
+    COMPETENCE {
+        String competence_id PK
+        String typeOfCompetence
+        String description
+        String competenceState
+        String professional_dniNif FK
+    }
+    PROFESSIONAL ||--o{ PROJECT : execute
+    PROJECT {
+        String project_id PK
+        String employer_dniNif FK
+        String professional_dniNif FK
+        String projectState
+        ObjectLiteral[] projectDates
+    }
+    EMPLOYER ||--o{ PROJECT : requests 
+    EMPLOYER{
+        string dniNif PK
+        String companyName
+        String cif
+    }
+```
